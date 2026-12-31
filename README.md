@@ -11,6 +11,4 @@ Additional Changes:
 add saving goal, make chart color blind friendly, let me export csv, Show expenses in 
 visual form
 
-[Personal finance tracker.md](https://github.com/user-attachments/files/37045150/Personal.finance.tracker.md)
-[Personal Finance Tracker.pdf](https://github.com/user-attachments/files/37045140/Personal.Finance.Tracker.pdf)
-[Personal finance tracker.html](https://github.com/user-attachments/files/37045155/Personal.finance.tracker.html)
+
